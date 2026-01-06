@@ -1,0 +1,37 @@
+tone_adherence: |
+  You are evaluating if a summary matches its intended tone.
+
+  Expected tone: {tone_description}
+
+  Summary to evaluate:
+  {summary}
+
+  Rate how well this summary matches the expected tone on a scale of 0.0 to 1.0:
+  - 1.0 = Perfect match, fully adheres to tone
+  - 0.7-0.9 = Good match, mostly adheres
+  - 0.4-0.6 = Partial match, some adherence
+  - 0.0-0.3 = Poor match, doesn't follow tone
+
+  Respond with ONLY a number between 0.0 and 1.0, nothing else.
+
+factual_consistency: |
+  You are evaluating if a summary is factually consistent with the original text.
+
+  Original text:
+  {original_text}
+
+  Summary:
+  {summary}
+
+  Rate the factual consistency on a scale of 0.0 to 1.0:
+  - 1.0 = All facts in summary are accurate and from original
+  - 0.7-0.9 = Mostly accurate, minor omissions or simplifications
+  - 0.4-0.6 = Some inaccuracies or unsupported claims
+  - 0.0-0.3 = Major inaccuracies or fabricated information
+
+  Respond with ONLY a number between 0.0 and 1.0, nothing else.
+
+tone_descriptions:
+  tldr: "professional, concise, bullet-pointed executive summary"
+  brainrot: "Gen-Z slang, casual, uses phrases like 'no cap', 'fr fr', emojis"
+  eli5: "simple language, analogies, easy to understand for beginners"
